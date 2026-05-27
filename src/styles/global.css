@@ -1,0 +1,188 @@
+/* ─── VARIABLES ─── */
+:root {
+  --dominant: #FAF9F6;
+  --accent: #E0F2FE;
+  --accent-dark: #0EA5E9;
+  --accent-hover: #BAE6FD;
+  --text: #1A1A2E;
+  --text-light: #6B7280;
+  --border: #E5E7EB;
+  --white: #FFFFFF;
+  --success: #22C55E;
+  --success-bg: #DCFCE7;
+  --success-border: #BBF7D0;
+  --success-text: #15803D;
+  --warning-bg: #FEF9C3;
+  --warning-text: #854D0E;
+  --danger: #EF4444;
+  --danger-bg: #FEE2E2;
+  --danger-text: #991B1B;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+  --sidebar-w: 240px;
+  --header-h: 64px;
+  --font-display: 'DM Serif Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+/* ─── RESET ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--dominant);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+button { font-family: var(--font-body); cursor: pointer; }
+input, select, textarea { font-family: var(--font-body); }
+a { text-decoration: none; color: inherit; }
+
+/* ─── LAYOUT CENTRÉ ─── */
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--accent);
+}
+
+/* ─── CARDS ─── */
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/* ─── BOUTONS ─── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: none;
+  transition: opacity 0.15s, background 0.15s;
+}
+
+.btn-primary {
+  background: var(--text);
+  color: var(--white);
+}
+.btn-primary:hover { opacity: 0.85; }
+
+.btn-secondary {
+  background: var(--accent);
+  color: var(--accent-dark);
+}
+.btn-secondary:hover { background: var(--accent-hover); }
+
+.btn-success {
+  background: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid var(--success-border);
+}
+.btn-ghost {
+  background: none;
+  color: var(--text-light);
+  text-decoration: underline;
+  padding: 12px 0;
+}
+.btn-danger {
+  background: none;
+  color: var(--danger);
+  border: 1px solid transparent;
+}
+
+/* ─── FORMULAIRE ─── */
+.form-field {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.form-field label {
+  font-weight: 500;
+  font-size: 0.93rem;
+  min-width: 150px;
+  flex-shrink: 0;
+}
+.form-field input,
+.form-field select {
+  flex: 1;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.93rem;
+  background: var(--dominant);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.form-field input:focus,
+.form-field select:focus {
+  border-color: var(--accent-dark);
+}
+
+/* ─── TABLE ─── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.data-table th {
+  background: var(--accent);
+  font-weight: 600;
+  font-size: 0.84rem;
+  padding: 13px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.data-table td {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #F3F4F6;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tbody tr:hover td { background: var(--dominant); }
+
+/* ─── BADGE ─── */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.badge-success { background: var(--success-bg); color: var(--success-text); }
+.badge-warning { background: var(--warning-bg); color: var(--warning-text); }
+.badge-danger  { background: var(--danger-bg);  color: var(--danger-text);  }
+
+/* ─── TOAST ─── */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--text);
+  color: var(--white);
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  z-index: 9999;
+  box-shadow: var(--shadow-md);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 768px) {
+  .form-field { flex-direction: column; align-items: flex-start; }
+  .form-field label { min-width: unset; }
+}

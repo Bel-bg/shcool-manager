@@ -1,0 +1,97 @@
+.form-card {
+  padding: 48px 56px;
+  max-width: 580px;
+  width: 100%;
+}
+
+.form-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* ─── LOGIN spécifique ─── */
+.login-card {
+  padding: 48px 56px;
+  max-width: 460px;
+  width: 100%;
+}
+.login-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* ─── MOMO card ─── */
+.momo-amount {
+  text-align: center;
+  color: var(--text-light);
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+.momo-amount strong { color: var(--text); font-size: 1.1rem; }
+
+.momo-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin: 24px 0;
+  background: var(--dominant);
+}
+.momo-badge span { font-size: 0.9rem; color: var(--text-light); }
+
+.momo-logo {
+  width: 48px;
+  height: 48px;
+}
+
+/* ─── SUCCESS ─── */
+.success-card {
+  padding: 64px 56px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+}
+.success-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--success-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+.success-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+.success-card p {
+  color: var(--text-light);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 600px) {
+  .form-card, .login-card, .success-card { padding: 32px 24px; }
+}

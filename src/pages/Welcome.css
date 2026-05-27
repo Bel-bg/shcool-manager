@@ -1,0 +1,41 @@
+.welcome-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--dominant);
+  padding: 24px;
+}
+
+.welcome-card {
+  padding: 64px 80px;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+}
+
+.welcome-header { margin-bottom: 48px; }
+
+.welcome-card h1 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.welcome-card p {
+  color: var(--text-light);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.welcome-actions .btn { width: 100%; padding: 14px; }
+
+@media (max-width: 500px) {
+  .welcome-card { padding: 40px 24px; }
+}

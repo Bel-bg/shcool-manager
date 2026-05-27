@@ -1,0 +1,21 @@
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  z-index: 9999;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  animation: slideUp 0.25s ease;
+}
+
+.toast--info    { background: #1A1A2E; color: #fff; }
+.toast--success { background: #DCFCE7; color: #15803D; border: 1px solid #BBF7D0; }
+.toast--error   { background: #FEE2E2; color: #991B1B; border: 1px solid #FECACA; }
+
+@keyframes slideUp {
+  from { transform: translateY(10px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
