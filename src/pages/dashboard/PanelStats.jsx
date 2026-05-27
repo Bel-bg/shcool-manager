@@ -2,6 +2,7 @@ import React, { useMemo } from 'react'
 import { Pie } from 'react-chartjs-2'
 import { Chart as ChartJS, ArcElement, Tooltip, Legend } from 'chart.js'
 import './Panel.css'
+import { CLASSES, FRAIS_SCOLARITE, formatFcfa } from '../../data/fraisData.js'
 
 ChartJS.register(ArcElement, Tooltip, Legend)
 
@@ -38,7 +39,7 @@ export default function PanelStats({ students }) {
 
   return (
     <div className="panel">
-      <div className="panel-header"><h3>Statistiques</h3></div>
+      <div className="panel-header"><h3>Statistiques Générales</h3></div>
       <div className="stats-grid">
         {/* Résumé cards */}
         <div className="stat-summary-grid">
@@ -73,6 +74,56 @@ export default function PanelStats({ students }) {
             </div>
           </div>
         </div>
+      </div>
+      <div className="panel-header"><h3>Statistiques Par Classe</h3></div>
+      {/* Zone pour les statistiques par classe */}
+      <div className="class-stats">
+        <table className="class-stats-table">
+          <thead>
+            <tr>
+              <th>Classe</th>
+              <th>Élèves</th>
+              <th>Complètement payés</th>
+              <th>Partiels</th>
+              <th>Aucun</th>
+              <th>Montant Collecté</th>
+            </tr>
+          </thead>
+          <tbody>
+            {CLASSES.map(cls => {
+              const list = students.filter(s => s.classe === cls)
+              const total = list.length
+              let fully = 0, partial = 0, none = 0, collected = 0
+              const fees = FRAIS_SCOLARITE[cls] || { tranche1: 0, tranche2: 0, tranche3: 0 }
+
+              list.forEach(s => {
+                const vals = Object.values(s.paiements || {})
+                const paidCount = vals.filter(v => v === 'Payé').length
+                if (paidCount === 3) fully++
+                else if (paidCount > 0) partial++
+                else none++
+
+                // Sum collected amounts by tranche
+                if (s.paiements) {
+                  if (s.paiements.tranche1 === 'Payé') collected += fees.tranche1
+                  if (s.paiements.tranche2 === 'Payé') collected += fees.tranche2
+                  if (s.paiements.tranche3 === 'Payé') collected += fees.tranche3
+                }
+              })
+
+              return (
+                <tr key={cls}>
+                  <td>{cls}</td>
+                  <td>{total}</td>
+                  <td>{fully}</td>
+                  <td>{partial}</td>
+                  <td>{none}</td>
+                  <td>{formatFcfa(collected)}</td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
       </div>
     </div>
   )

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement MoMo</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .payment-box { border: 1px solid #ccc; padding: 20px; width: 300px; margin: auto; border-radius: 10px; }
+        input { padding: 10px; width: 90%; margin-bottom: 15px; }
+        button { background-color: #ffcc00; color: #000; padding: 10px 20px; border: none; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="payment-box">
+        <h3>Payer le Produit</h3>
+        <p>Montant : <strong>5000 FCFA</strong></p> <input type="tel" id="phoneNumber" placeholder="Numéro MTN (ex: 97......)" required>
+        <button onclick="declencherPaiement()">Payer avec MoMo</button>
+    </div>
+
+    <script>
+        function declencherPaiement() {
+            const numero = document.getElementById('phoneNumber').value;
+            
+            if(!numero) {
+                alert("Mets un numéro valide bro !");
+                return;
+            }
+
+            // Ici, on n'appelle PAS MTN directement. 
+            // On envoie le numéro à TON serveur backend.
+            fetch('https://ton-serveur.com/api/payer', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ telephone: numero })
+                // Le montant (5000) est géré côté serveur pour éviter les triches !
+            })
+            .then(response => response.json())
+            .then(data => alert("Regarde ton téléphone, valide le pop-up MTN !"))
+            .catch(error => console.error('Erreur:', error));
+        }
+    </script>
+</body>
+</html>

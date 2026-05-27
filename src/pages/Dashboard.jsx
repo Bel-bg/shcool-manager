@@ -35,7 +35,6 @@ export default function Dashboard() {
     <div className="dashboard">
       <aside className="sidebar">
         <div className="sidebar-header">
-          <div className="sidebar-logo">GS</div>
           <span className="sidebar-title">Gestion Scolaire</span>
         </div>
 

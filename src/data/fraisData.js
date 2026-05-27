@@ -1,6 +1,6 @@
 export const CLASSES = ['6ème', '5ème', '4ème', '3ème', '2nde', '1ère', 'Terminale']
 
-export const FRAIS_INSCRIPTION = 5000 // FCFA
+export const FRAIS_INSCRIPTION = 5 // FCFA
 
 export const FRAIS_SCOLARITE = {
   '6ème':      { tranche1: 75000, tranche2: 40000, tranche3: 20000 },

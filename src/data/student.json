@@ -1,0 +1,322 @@
+[
+  {
+    "nom": "Adeyemi",
+    "prenom": "Khadijat",
+    "dob": "2010-03-15",
+    "classe": "6ème",
+    "statut": "Fille",
+    "email": "khadijat.adeyemi@gmail.com",
+    "telephone": "0197234561",
+    "matricule": "MTR24056501",
+    "createdAt": "2025-09-10T14:32:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Bakary",
+    "prenom": "Mohamed",
+    "dob": "2009-07-22",
+    "classe": "5ème",
+    "statut": "Garçon",
+    "email": "m.bakary@yahoo.com",
+    "telephone": "0195123456",
+    "matricule": "MTR24056502",
+    "createdAt": "2025-09-12T10:15:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Coulibaly",
+    "prenom": "Aminata",
+    "dob": "2008-11-05",
+    "classe": "4ème",
+    "statut": "Fille",
+    "email": "aminata.coulibaly@gmail.com",
+    "telephone": "0194789012",
+    "matricule": "MTR24056503",
+    "createdAt": "2025-09-14T09:45:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Diallo",
+    "prenom": "Mamadou",
+    "dob": "2007-05-18",
+    "classe": "3ème",
+    "statut": "Garçon",
+    "email": "mamadou.diallo@outlook.com",
+    "telephone": "0196345789",
+    "matricule": "MTR24056504",
+    "createdAt": "2025-09-15T11:20:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Ekanem",
+    "prenom": "Omorede",
+    "dob": "2006-02-28",
+    "classe": "2nde",
+    "statut": "Fille",
+    "email": "omorede.ekanem@gmail.com",
+    "telephone": "0198567234",
+    "matricule": "MTR24056505",
+    "createdAt": "2025-09-16T08:30:00.000Z",
+    "paiements": {
+      "tranche1": "En attente",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Faye",
+    "prenom": "Ibrahima",
+    "dob": "2005-08-12",
+    "classe": "1ère",
+    "statut": "Garçon",
+    "email": "ibrahima.faye@yahoo.com",
+    "telephone": "0191234567",
+    "matricule": "MTR24056506",
+    "createdAt": "2025-09-17T13:45:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Gueye",
+    "prenom": "Aissatou",
+    "dob": "2004-12-01",
+    "classe": "Terminale",
+    "statut": "Fille",
+    "email": "aissatou.gueye@gmail.com",
+    "telephone": "0197890123",
+    "matricule": "MTR24056507",
+    "createdAt": "2025-09-18T15:00:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Habib",
+    "prenom": "Fatoumata",
+    "dob": "2010-01-20",
+    "classe": "6ème",
+    "statut": "Fille",
+    "email": "fatoumata.habib@yahoo.com",
+    "telephone": "0194567890",
+    "matricule": "MTR24056508",
+    "createdAt": "2025-09-19T10:30:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Ibrahim",
+    "prenom": "Sekou",
+    "dob": "2009-04-14",
+    "classe": "5ème",
+    "statut": "Garçon",
+    "email": "sekou.ibrahim@gmail.com",
+    "telephone": "0196234567",
+    "matricule": "MTR24056509",
+    "createdAt": "2025-09-20T12:00:00.000Z",
+    "paiements": {
+      "tranche1": "En attente",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Jade",
+    "prenom": "Nana",
+    "dob": "2008-06-30",
+    "classe": "4ème",
+    "statut": "Fille",
+    "email": "nana.jade@outlook.com",
+    "telephone": "0195789012",
+    "matricule": "MTR24056510",
+    "createdAt": "2025-09-21T14:15:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Kane",
+    "prenom": "Ousmane",
+    "dob": "2007-09-07",
+    "classe": "3ème",
+    "statut": "Garçon",
+    "email": "ousmane.kane@gmail.com",
+    "telephone": "0198901234",
+    "matricule": "MTR24056511",
+    "createdAt": "2025-09-22T09:00:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Laporte",
+    "prenom": "Yasmina",
+    "dob": "2006-10-16",
+    "classe": "2nde",
+    "statut": "Fille",
+    "email": "yasmina.laporte@yahoo.com",
+    "telephone": "0191567890",
+    "matricule": "MTR24056512",
+    "createdAt": "2025-09-23T11:30:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Marty",
+    "prenom": "Jean-Pierre",
+    "dob": "2005-03-25",
+    "classe": "1ère",
+    "statut": "Garçon",
+    "email": "jp.marty@gmail.com",
+    "telephone": "0194345678",
+    "matricule": "MTR24056513",
+    "createdAt": "2025-09-24T16:45:00.000Z",
+    "paiements": {
+      "tranche1": "En attente",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Ndiaye",
+    "prenom": "Mariama",
+    "dob": "2004-07-08",
+    "classe": "Terminale",
+    "statut": "Fille",
+    "email": "mariama.ndiaye@gmail.com",
+    "telephone": "0196123456",
+    "matricule": "MTR24056514",
+    "createdAt": "2025-09-25T13:20:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Okafor",
+    "prenom": "Chisom",
+    "dob": "2009-12-11",
+    "classe": "6ème",
+    "statut": "Fille",
+    "email": "chisom.okafor@yahoo.com",
+    "telephone": "0195234567",
+    "matricule": "MTR24056515",
+    "createdAt": "2025-09-26T08:45:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Patel",
+    "prenom": "Rajesh",
+    "dob": "2008-09-19",
+    "classe": "5ème",
+    "statut": "Garçon",
+    "email": "rajesh.patel@gmail.com",
+    "telephone": "0197901234",
+    "matricule": "MTR24056516",
+    "createdAt": "2025-09-27T10:00:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Quah",
+    "prenom": "Mei-Ling",
+    "dob": "2007-11-02",
+    "classe": "4ème",
+    "statut": "Fille",
+    "email": "meiling.quah@outlook.com",
+    "telephone": "0194012345",
+    "matricule": "MTR24056517",
+    "createdAt": "2025-09-28T12:30:00.000Z",
+    "paiements": {
+      "tranche1": "En attente",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Rossi",
+    "prenom": "Marco",
+    "dob": "2006-04-27",
+    "classe": "3ème",
+    "statut": "Garçon",
+    "email": "marco.rossi@gmail.com",
+    "telephone": "0196567890",
+    "matricule": "MTR24056518",
+    "createdAt": "2025-09-29T15:15:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "Payé"
+    }
+  },
+  {
+    "nom": "Silva",
+    "prenom": "Clara",
+    "dob": "2005-06-13",
+    "classe": "2nde",
+    "statut": "Fille",
+    "email": "clara.silva@yahoo.com",
+    "telephone": "0198234567",
+    "matricule": "MTR24056519",
+    "createdAt": "2025-09-30T11:45:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "En attente",
+      "tranche3": "En attente"
+    }
+  },
+  {
+    "nom": "Tanaka",
+    "prenom": "Yuki",
+    "dob": "2004-01-31",
+    "classe": "1ère",
+    "statut": "Fille",
+    "email": "yuki.tanaka@gmail.com",
+    "telephone": "0191890123",
+    "matricule": "MTR24056520",
+    "createdAt": "2025-10-01T09:30:00.000Z",
+    "paiements": {
+      "tranche1": "Payé",
+      "tranche2": "Payé",
+      "tranche3": "En attente"
+    }
+  }
+]

@@ -1,11 +1,12 @@
-import React from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
-import Welcome from './pages/Welcome.jsx'
-import Register from './pages/Register.jsx'
-import Paiement from './pages/Paiement.jsx'
-import Success from './pages/Success.jsx'
-import Login from './pages/Login.jsx'
-import Dashboard from './pages/Dashboard.jsx'
+import React from "react";
+import { Routes, Route, Navigate } from "react-router-dom";
+import Welcome from "./pages/Welcome.jsx";
+import Register from "./pages/Register.jsx";
+import Paiement from "./pages/Paiement.jsx";
+import Success from "./pages/Success.jsx";
+import Login from "./pages/Login.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
 export default function App() {
   return (
@@ -16,7 +17,7 @@ export default function App() {
       <Route path="/succes" element={<Success />} />
       <Route path="/connexion" element={<Login />} />
       <Route path="/dashboard/*" element={<Dashboard />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
-  )
+  );
 }
